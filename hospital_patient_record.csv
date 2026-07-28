@@ -1,0 +1,26 @@
+PatientID,Name,Age,Gender,Department,Admission Date,Diagnosis,Blood Group,Bill Amount,Status
+P001,Anita Sharma,34,Female,Cardiology,2026-01-05,Hypertension,B+,15000,Discharged
+P002,Ravi Kumar,45,Male,Orthopedics,2026-01-06,Fracture,O+,22000,Discharged
+P003,Sneha Patel,29,Female,Gynecology,2026-01-07,Pregnancy Checkup,A+,5000,Discharged
+P004,Amit Singh,52,Male,Cardiology,2026-01-08,Heart Attack,B-,85000,Admitted
+P005,Priya Das,,Female,Neurology,2026-01-09,Migraine,AB+,7000,Discharged
+P006,Suresh Nair,60,Male,Oncology,2026-01-10,Lung Cancer,O-,120000,Admitted
+P007,Kavita Rao,38,Female,Dermatology,2026-01-11,Skin Allergy,A-,3000,Discharged
+P008,Manoj Verma,41,Male,Orthopedics,2026-01-12,Knee Surgery,B+,45000,Admitted
+P009,Rekha Iyer,27,Female,Pediatrics,2026-01-13,Fever,O+,2500,Discharged
+P010,Vikram Joshi,55,Male,Cardiology,2026-01-14,Bypass Surgery,AB-,150000,Admitted
+P011,Anjali Mehta,33,Female,Neurology,2026-01-15,Seizure,B+,18000,Discharged
+P012,Deepak Gupta,,Male,General Medicine,2026-01-16,Diabetes,O+,6000,Discharged
+P013,Pooja Reddy,25,Female,Gynecology,2026-01-17,Delivery,A+,30000,Discharged
+P014,Arjun Malhotra,48,Male,Oncology,2026-01-18,Chemotherapy,B-,95000,Admitted
+P015,Neha Kapoor,31,Female,Dermatology,2026-01-19,Acne Treatment,AB+,2000,Discharged
+P016,Sanjay Yadav,63,Male,Cardiology,2026-01-20,Hypertension,O-,17000,Discharged
+P017,Meera Nair,,Female,Pediatrics,2026-01-21,Asthma,A-,4000,Discharged
+P018,Rahul Chatterjee,39,Male,Orthopedics,2026-01-22,Fracture,B+,25000,Discharged
+P019,Divya Menon,44,Female,General Medicine,2026-01-23,Diabetes,O+,7000,Discharged
+P020,Karan Malhotra,50,Male,Neurology,2026-01-24,Stroke,AB-,110000,Admitted
+P021,Sanjay Yadav,63,Male,Cardiology,2026-01-20,Hypertension,O-,17000,Discharged
+P022,Tanvi Bhatt,22,Female,Gynecology,2026-01-25,Pregnancy Checkup,A+,5500,Discharged
+P023,Ramesh Chandra,58,Male,Oncology,2026-01-26,Prostate Cancer,B+,98000,Admitted
+P024,Shalini Desai,36,Female,Dermatology,2026-01-27,Eczema,,3200,Discharged
+P025,Vivek Bansal,47,Male,General Medicine,2026-01-28,Cholesterol,O+,6500,Discharged
