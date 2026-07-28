@@ -1,0 +1,26 @@
+PatientID,Name,Age,Gender,Department,Admission Date,Diagnosis,Blood Group,Total Bill,Status,Bill Category
+P001,Anita Sharma,34,F,Cardiology,2026-01-05,Hypertension,B+,15000,Discharged,Medium
+P002,Ravi Kumar,45,M,Orthopedics,2026-01-06,Fracture,O+,22000,Discharged,Medium
+P003,Sneha Patel,29,F,Gynecology,2026-01-07,Pregnancy Checkup,A+,5000,Discharged,Low
+P004,Amit Singh,52,M,Cardiology,2026-01-08,Heart Attack,B-,85000,Admitted,High
+P005,Priya Das,42,F,Neurology,2026-01-09,Migraine,AB+,7000,Discharged,Low
+P006,Suresh Nair,60,M,Oncology,2026-01-10,Lung Cancer,O-,120000,Admitted,High
+P007,Kavita Rao,38,F,Dermatology,2026-01-11,Skin Allergy,A-,3000,Discharged,Low
+P008,Manoj Verma,41,M,Orthopedics,2026-01-12,Knee Surgery,B+,45000,Admitted,Medium
+P009,Rekha Iyer,27,F,Pediatrics,2026-01-13,Fever,O+,2500,Discharged,Low
+P010,Vikram Joshi,55,M,Cardiology,2026-01-14,Bypass Surgery,AB-,150000,Admitted,High
+P011,Anjali Mehta,33,F,Neurology,2026-01-15,Seizure,B+,18000,Discharged,Medium
+P012,Deepak Gupta,42,M,General Medicine,2026-01-16,Diabetes,O+,6000,Discharged,Low
+P013,Pooja Reddy,25,F,Gynecology,2026-01-17,Delivery,A+,30000,Discharged,Medium
+P014,Arjun Malhotra,48,M,Oncology,2026-01-18,Chemotherapy,B-,95000,Admitted,High
+P015,Neha Kapoor,31,F,Dermatology,2026-01-19,Acne Treatment,AB+,2000,Discharged,Low
+P016,Sanjay Yadav,63,M,Cardiology,2026-01-20,Hypertension,O-,17000,Discharged,Medium
+P017,Meera Nair,42,F,Pediatrics,2026-01-21,Asthma,A-,4000,Discharged,Low
+P018,Rahul Chatterjee,39,M,Orthopedics,2026-01-22,Fracture,B+,25000,Discharged,Medium
+P019,Divya Menon,44,F,General Medicine,2026-01-23,Diabetes,O+,7000,Discharged,Low
+P020,Karan Malhotra,50,M,Neurology,2026-01-24,Stroke,AB-,110000,Admitted,High
+P021,Sanjay Yadav,63,M,Cardiology,2026-01-20,Hypertension,O-,17000,Discharged,Medium
+P022,Tanvi Bhatt,22,F,Gynecology,2026-01-25,Pregnancy Checkup,A+,5500,Discharged,Low
+P023,Ramesh Chandra,58,M,Oncology,2026-01-26,Prostate Cancer,B+,98000,Admitted,High
+P024,Shalini Desai,36,F,Dermatology,2026-01-27,Eczema,Unknown,3200,Discharged,Low
+P025,Vivek Bansal,47,M,General Medicine,2026-01-28,Cholesterol,O+,6500,Discharged,Low
